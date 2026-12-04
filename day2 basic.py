@@ -1,4 +1,4 @@
-"""
+#
 num1 = float(input("Enter first number: "))
 num2 = float(input("Enter second number: "))
 print("Select operation:")
@@ -69,7 +69,7 @@ elif choice == 6:
     print(num1 >= num2)
 else:
     print("Invalid input! Please enter a valid choice (1/2/3/4/5/6).")
-"""
+
 #Assignment Operators Demonstration
 
 nums=50
